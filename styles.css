@@ -1,0 +1,91 @@
+*{
+    margin: 0px;
+}
+
+body{
+    background-color: #d0c75c;
+    font-family: Verdana;
+}
+
+.titulo{
+    padding-left: 30px;
+    color: #59351f;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.descricao{
+    margin-top: 10px;
+    color:#291203;
+    font-size: 18px;
+}
+
+hr{
+    margin-top: 10px;
+    border: 1px solid #5c4630;
+}
+
+.panqueca{
+    float: right;
+    margin: 0 40% 15px 10px;
+    max-width: 45%;
+}
+
+.ingredientes{
+    padding-left: 20px;
+    margin-top: 20px;
+    color: #70340e;
+}
+
+.ingrediente{
+    margin-top: 10px;
+    color: #000;
+    line-height: 40px;
+    font-size: 18px;
+}
+
+.modo{
+    padding-left: 20px;
+    margin-top: 20px;
+    color: #87552f
+}
+
+.preparo{
+    margin-top: 10px;
+    color: #000;
+    line-height: 40px;
+    font-size: 18px;
+}
+
+.dica{
+    padding-left: 20px;
+    margin-top: 20px;
+    color: #000000;
+    background-color:#87552f;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 10px 15px;
+}
+
+.texto-dica{
+    margin-top: 10px;
+    color: #000;
+    font-size: 18px;
+}
+
+.link{
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+a:link{
+    color: #70340e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:visited{
+    color: #70340e;
+    text-decoration: none;
+    font-weight: bold;
+}
